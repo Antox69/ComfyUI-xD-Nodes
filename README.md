@@ -12,7 +12,7 @@ Custom nodes for image sequence work in ComfyUI. All appear under the **xD** cat
 
 Run inside `ComfyUI/custom_nodes`, using ComfyUI's Python, then restart ComfyUI:
 
-    git clone https://github.com/YOUR-USERNAME/ComfyUI-xD-Nodes
+   git clone https://github.com/Antox69/ComfyUI-xD-Nodes
     pip install -r ComfyUI-xD-Nodes/requirements.txt
 
 ## Notes
